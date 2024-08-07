@@ -1,6 +1,6 @@
 # Narrative Kingdom Management
 ## The Kingdom Turn
-  One week per month must be spent on the leaders of a kingdom deciding how the kingdom should evolve. If this time is not spent in the kingdom, the kingdom loses XP equal to the number of leaders who did not appear to manage the kingdom.
+  One week per month must be spent on the leaders of a kingdom deciding how the kingdom should evolve. If this time is not spent in the kingdom, the kingdom loses XP equal to the number of leaders who did not appear to manage the kingdom. You may not have more than one Kingdom Turn per month.
 
   There are two main phases to the Kingdom Turn. **Kingdom Projects** and **Kingdom Events**.
 
