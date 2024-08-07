@@ -1,3 +1,5 @@
+[Full Rules are on the Next Page Here](https://github.com/Knightish-writes/narrative-kingdom-management-pf2e/wiki/Narrative-Kingdom-Management)
+
 # Goals
 ## Simplification
   The purpose of these house rules are to simplify the kingdom management rules of Pathfinder 2E’s Kingmaker Adventure Path. As such, these rules care little about managing each individual city or managing trade agreements. We assume that happens during the week you spend on your projects.
