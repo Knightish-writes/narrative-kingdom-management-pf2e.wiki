@@ -34,6 +34,8 @@
 ## Kingdom Events
   After spending a week working on projects a **Kingdom Event** may occur. Treat Kingdom Events as ten-segment clocks for the sake of resolving them and providing Kingdom XP. The difference is that events can be handled outside of the normal kingdom turn if players choose to spend downtime on it.
 
+  Events should be inspired from the adventure path itself, but all should use a ten segment clock for resolution. Or, the GM can run the event as having the PCs enter combat or leave to a dungeon.
+
 ## Advancement
   The Kingdom receives XP according to the complexity of the project completed.
   
