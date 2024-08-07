@@ -19,3 +19,6 @@
 
 ## Leaders
   A PC who has taken a role in the kingdom is a leader in that kingdom. They can create projects and resolve Kingdom Events. They also benefit from Kingdom Benefits.
+
+# Inspirations
+  This project was inspired by [_ICON's_](https://massif-press.itch.io/icon) ambitions and camp systems which themselves are based on [_Blades in the Dark's_](https://evilhat.com/product/blades-in-the-dark/) systems. Please support these creators when possible.
