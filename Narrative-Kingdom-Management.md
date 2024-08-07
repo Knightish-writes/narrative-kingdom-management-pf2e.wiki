@@ -31,6 +31,9 @@
 
   When finishing a project, the GM should provide some description about how it helps the leaders or the kingdom become a different place.
 
+## Claiming a Hex
+  Hexes take a single day to claim from a single leader.
+
 ## Kingdom Events
   After spending a week working on projects a **Kingdom Event** may occur. Treat Kingdom Events as ten-segment clocks for the sake of resolving them and providing Kingdom XP. The difference is that events can be handled outside of the normal kingdom turn if players choose to spend downtime on it.
 
