@@ -113,7 +113,7 @@
   Kingdom Events are now resolved using a four segmented clock. It still provides 3XP for resolving the problem.
 
 ### One Banner, One Flag
-  When Aiding another leader with their project, treat the result as one degree of success higher.
+  When Aiding another leader with their project, treat the result of the _Aid_ check as one degree of success higher.
 
 ### Prosperous Kingdom
   When you earn money from _Collect Taxes_ you treat it instead as a Critical Success on the Earn Income Table for the Kingdom’s level.
